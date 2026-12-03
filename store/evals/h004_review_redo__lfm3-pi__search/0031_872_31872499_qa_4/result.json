@@ -1,0 +1,24 @@
+{
+  "task": "0031_872_31872499_qa_4",
+  "model": "lfm3-pi",
+  "difficulty": "medium",
+  "question": "After applying upsampling, what is the ratio of non-readmitted to readmitted patients in the resampled dataset?",
+  "gold": "1:1",
+  "answer": "1.169758219265703",
+  "correctness": 0.0,
+  "timed_out": false,
+  "error": null,
+  "agent_seconds": 357.0,
+  "pi_calls": 2,
+  "turns": 12,
+  "tool_calls": 11,
+  "input_tokens": 113388,
+  "output_tokens": 4834,
+  "tools": {
+    "bash": 10,
+    "read": 1
+  },
+  "killed_calls": 1,
+  "verifier_log": "[grader] gold='1:1' pred='1.169758219265703' reward=0.0 method=miss\n",
+  "seconds": 359.4
+}

@@ -1,0 +1,20 @@
+{
+  "harness": "h004_review_redo",
+  "model": "lfm3-pi",
+  "set": "search",
+  "n": 30,
+  "errors": 0,
+  "pass_rate": 0.7,
+  "solved": 21,
+  "timeouts": 0,
+  "mean_tool_calls": 5.2,
+  "mean_turns": 6.7,
+  "mean_tokens": 37971.4,
+  "mean_output_tokens": 2857.0,
+  "mean_seconds": 213.1,
+  "by_difficulty": {
+    "easy": "6/6",
+    "medium": "13/15",
+    "hard": "2/9"
+  }
+}

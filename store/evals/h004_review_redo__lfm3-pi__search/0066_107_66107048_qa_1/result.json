@@ -1,0 +1,23 @@
+{
+  "task": "0066_107_66107048_qa_1",
+  "model": "lfm3-pi",
+  "difficulty": "medium",
+  "question": "What is the most frequently recorded February average temperature in the Northeast, and how many times does it occur?",
+  "gold": "26.2\u00b0F, 5 times",
+  "answer": "26.2, 5",
+  "correctness": 1.0,
+  "timed_out": false,
+  "error": null,
+  "agent_seconds": 61.4,
+  "pi_calls": 2,
+  "turns": 5,
+  "tool_calls": 3,
+  "input_tokens": 9149,
+  "output_tokens": 1015,
+  "tools": {
+    "bash": 3
+  },
+  "killed_calls": 0,
+  "verifier_log": "[grader] gold='26.2\u00b0F, 5 times' pred='26.2, 5' reward=1.0 method=numeric\n",
+  "seconds": 65.1
+}

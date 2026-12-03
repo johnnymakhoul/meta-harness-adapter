@@ -1,0 +1,23 @@
+{
+  "task": "0095_339_95339518_qa_4",
+  "model": "lfm3-pi",
+  "difficulty": "medium",
+  "question": "Which hours-per-week category (\"40 hrs\", \"<40 hrs\", or \">40hrs\") has the highest proportion of individuals with a salary greater than 50K?",
+  "gold": ">40hrs",
+  "answer": ">40hrs",
+  "correctness": 1.0,
+  "timed_out": false,
+  "error": null,
+  "agent_seconds": 151.3,
+  "pi_calls": 2,
+  "turns": 6,
+  "tool_calls": 4,
+  "input_tokens": 16139,
+  "output_tokens": 2771,
+  "tools": {
+    "bash": 4
+  },
+  "killed_calls": 0,
+  "verifier_log": "[grader] gold='>40hrs' pred='>40hrs' correctness=1.0 method=exact\n",
+  "seconds": 154.4
+}

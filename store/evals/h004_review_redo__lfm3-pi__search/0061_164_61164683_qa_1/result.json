@@ -1,0 +1,23 @@
+{
+  "task": "0061_164_61164683_qa_1",
+  "model": "lfm3-pi",
+  "difficulty": "medium",
+  "question": "What is the maximum biodiversity count (number of species) recorded in any national park in the dataset?",
+  "gold": "6623",
+  "answer": "6623",
+  "correctness": 1.0,
+  "timed_out": false,
+  "error": null,
+  "agent_seconds": 146.7,
+  "pi_calls": 2,
+  "turns": 4,
+  "tool_calls": 3,
+  "input_tokens": 11763,
+  "output_tokens": 749,
+  "tools": {
+    "bash": 3
+  },
+  "killed_calls": 1,
+  "verifier_log": "[grader] gold='6623' pred='6623' reward=1.0 method=exact\n",
+  "seconds": 149.4
+}

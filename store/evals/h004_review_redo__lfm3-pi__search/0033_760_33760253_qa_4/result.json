@@ -1,0 +1,23 @@
+{
+  "task": "0033_760_33760253_qa_4",
+  "model": "lfm3-pi",
+  "difficulty": "medium",
+  "question": "What is the mean death year in the balanced dataset after stratified sampling by age quartiles?",
+  "gold": "2012.35",
+  "answer": "2012.3517569204957",
+  "correctness": 1.0,
+  "timed_out": false,
+  "error": null,
+  "agent_seconds": 237.3,
+  "pi_calls": 2,
+  "turns": 5,
+  "tool_calls": 4,
+  "input_tokens": 14114,
+  "output_tokens": 2187,
+  "tools": {
+    "bash": 4
+  },
+  "killed_calls": 1,
+  "verifier_log": "[grader] gold='2012.35' pred='2012.3517569204957' reward=1.0 method=numeric\n",
+  "seconds": 239.4
+}
