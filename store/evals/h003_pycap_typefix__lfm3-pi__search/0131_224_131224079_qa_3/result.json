@@ -1,0 +1,23 @@
+{
+  "task": "0131_224_131224079_qa_3",
+  "model": "lfm3-pi",
+  "difficulty": "hard",
+  "question": "What is the precision score of the model as evaluated on the training data?",
+  "gold": "1.0",
+  "answer": "1.0",
+  "correctness": 1.0,
+  "timed_out": false,
+  "error": null,
+  "agent_seconds": 255.2,
+  "pi_calls": 1,
+  "turns": 11,
+  "tool_calls": 10,
+  "input_tokens": 73765,
+  "output_tokens": 5143,
+  "tools": {
+    "bash": 10
+  },
+  "killed_calls": 0,
+  "verifier_log": "[grader] gold='1.0' pred='1.0' reward=1.0 method=exact\n",
+  "seconds": 256.7
+}

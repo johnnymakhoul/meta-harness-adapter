@@ -1,0 +1,20 @@
+{
+  "harness": "h000_baseline",
+  "model": "lfm3-base",
+  "set": "search",
+  "n": 27,
+  "errors": 3,
+  "pass_rate": 0.556,
+  "solved": 15,
+  "timeouts": 2,
+  "mean_tool_calls": 9.6,
+  "mean_turns": 10.2,
+  "mean_tokens": 96808.7,
+  "mean_output_tokens": 3289.1,
+  "mean_seconds": 202.9,
+  "by_difficulty": {
+    "easy": "4/5",
+    "medium": "10/14",
+    "hard": "1/8"
+  }
+}

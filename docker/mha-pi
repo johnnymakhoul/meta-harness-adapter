@@ -1,0 +1,28 @@
+#!/usr/bin/env bash
+# mha-pi: the only way a harness may call the model.
+# Runs pi against the model under test ($PI_PROVIDER / $PI_MODEL), logs the call's events to
+# /trace/pi-<n>.jsonl (minus streaming deltas), and prints the final assistant text on stdout.
+# All arguments are passed to pi, e.g.:  mha-pi --append-system-prompt /harness/system.md -p "$prompt"
+set -uo pipefail
+mkdir -p /trace
+n=$(find /trace -maxdepth 1 -name 'pi-*.jsonl' | wc -l)
+out="/trace/pi-${n}.jsonl"
+pi --offline --no-session --no-context-files --provider "$PI_PROVIDER" --model "$PI_MODEL" --mode json "$@" \
+  | grep -v -E '"type":"(message_update|tool_execution_update)"' > "$out"
+status=${PIPESTATUS[0]}
+python3 - "$out" <<'EOF'
+import json, sys
+text = ""
+for line in open(sys.argv[1]):
+    try:
+        e = json.loads(line)
+    except ValueError:
+        continue
+    if e.get("type") == "agent_end":
+        for m in e.get("messages", []):
+            if m.get("role") == "assistant":
+                t = "".join(c.get("text", "") for c in m.get("content", []) if c.get("type") == "text")
+                text = t or text
+print(text)
+EOF
+exit "$status"

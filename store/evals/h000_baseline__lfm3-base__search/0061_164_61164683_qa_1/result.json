@@ -1,0 +1,26 @@
+{
+  "task": "0061_164_61164683_qa_1",
+  "model": "lfm3-base",
+  "difficulty": "medium",
+  "question": "What is the maximum biodiversity count (number of species) recorded in any national park in the dataset?",
+  "gold": "6623",
+  "answer": null,
+  "correctness": 0.0,
+  "timed_out": false,
+  "error": "model server error: Context size has been exceeded.",
+  "agent_seconds": 64.8,
+  "pi_calls": 1,
+  "turns": 3,
+  "tool_calls": 5,
+  "input_tokens": 20562,
+  "output_tokens": 398,
+  "tools": {
+    "bash": 3,
+    "read": 2
+  },
+  "killed_calls": 0,
+  "model_errors": 1,
+  "model_error_msg": "Context size has been exceeded.",
+  "verifier_log": "[grader] no answer at /workdir/answer.txt\n",
+  "seconds": 66.0
+}

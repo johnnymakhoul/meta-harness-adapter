@@ -1,0 +1,23 @@
+{
+  "task": "0033_745_33745374_qa_2",
+  "model": "lfm3-pi",
+  "difficulty": "hard",
+  "question": "What is the most significant positive contributor to Life Expectancy according to the LassoCV model coefficients?",
+  "gold": "infant deaths",
+  "answer": "2.4595809352535434",
+  "correctness": 0.0,
+  "timed_out": false,
+  "error": null,
+  "agent_seconds": 580.5,
+  "pi_calls": 2,
+  "turns": 27,
+  "tool_calls": 26,
+  "input_tokens": 195040,
+  "output_tokens": 12609,
+  "tools": {
+    "bash": 26
+  },
+  "killed_calls": 1,
+  "verifier_log": "[grader] gold='infant deaths' pred='2.4595809352535434' reward=0.0 method=miss\n",
+  "seconds": 583.1
+}

@@ -1,0 +1,23 @@
+{
+  "task": "0085_151_85151836_qa_1",
+  "model": "lfm3-pi",
+  "difficulty": "medium",
+  "question": "Is there a positive correlation between Federal Funds Target Rate and Unemployment Rate according to the analysis?",
+  "gold": "yes",
+  "answer": "0.28246028910894894",
+  "correctness": 0.0,
+  "timed_out": false,
+  "error": null,
+  "agent_seconds": 216.5,
+  "pi_calls": 2,
+  "turns": 6,
+  "tool_calls": 4,
+  "input_tokens": 18228,
+  "output_tokens": 4266,
+  "tools": {
+    "bash": 4
+  },
+  "killed_calls": 0,
+  "verifier_log": "[grader] gold='yes' pred='0.28246028910894894' correctness=0.0 method=miss\n",
+  "seconds": 218.4
+}

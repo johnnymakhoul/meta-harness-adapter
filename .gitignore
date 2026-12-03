@@ -1,0 +1,22 @@
+# Model weights (download: see README)
+models/
+
+# Downloaded tasks, data and HF cache
+cache/
+
+# Server logs
+logs/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Raw execution traces are large (tens of MB); keep result.json / summary.json only
+store/evals/*/*/trace/
+store/evals/*/*/agent.log
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/

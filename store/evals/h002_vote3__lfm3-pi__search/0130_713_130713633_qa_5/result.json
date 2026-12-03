@@ -1,0 +1,23 @@
+{
+  "task": "0130_713_130713633_qa_5",
+  "model": "lfm3-pi",
+  "difficulty": "hard",
+  "question": "What is the test accuracy of the Boosting ensemble classifier that uses a Decision Tree as the base estimator?",
+  "gold": "70.1",
+  "answer": "74.68",
+  "correctness": 0.0,
+  "timed_out": false,
+  "error": null,
+  "agent_seconds": 580.2,
+  "pi_calls": 2,
+  "turns": 21,
+  "tool_calls": 20,
+  "input_tokens": 98563,
+  "output_tokens": 10362,
+  "tools": {
+    "bash": 20
+  },
+  "killed_calls": 1,
+  "verifier_log": "[grader] gold='70.1' pred='74.68' reward=0.0 method=miss\n",
+  "seconds": 583.8
+}

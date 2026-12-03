@@ -1,0 +1,13 @@
+[project]
+name = "mha"
+version = "0.1.0"
+description = "Meta-Harness search over pi harnesses, with harness-adapted models"
+requires-python = ">=3.11"
+dependencies = ["pandas>=2", "pyarrow>=15", "huggingface_hub>=0.30"]
+
+[project.scripts]
+mha = "mha.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

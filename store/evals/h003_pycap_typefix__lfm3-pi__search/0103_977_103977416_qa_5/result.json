@@ -1,0 +1,23 @@
+{
+  "task": "0103_977_103977416_qa_5",
+  "model": "lfm3-pi",
+  "difficulty": "hard",
+  "question": "What is the precision score for class 1 (exoplanets) in the Logistic Regression model's performance metrics?",
+  "gold": "0.97",
+  "answer": "0.9933110367892977",
+  "correctness": 1.0,
+  "timed_out": false,
+  "error": null,
+  "agent_seconds": 434.5,
+  "pi_calls": 1,
+  "turns": 6,
+  "tool_calls": 5,
+  "input_tokens": 146058,
+  "output_tokens": 1826,
+  "tools": {
+    "bash": 5
+  },
+  "killed_calls": 0,
+  "verifier_log": "[grader] gold='0.97' pred='0.9933110367892977' reward=1.0 method=numeric\n",
+  "seconds": 440.9
+}

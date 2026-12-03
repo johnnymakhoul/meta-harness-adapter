@@ -1,0 +1,16 @@
+{
+  "providers": {
+    "local-base": {
+      "baseUrl": "http://host.docker.internal:8080/v1",
+      "api": "openai-completions",
+      "apiKey": "dummy",
+      "models": [{ "id": "lfm3-base" }]
+    },
+    "local-pi": {
+      "baseUrl": "http://host.docker.internal:8081/v1",
+      "api": "openai-completions",
+      "apiKey": "dummy",
+      "models": [{ "id": "lfm3-harbor-pi" }]
+    }
+  }
+}

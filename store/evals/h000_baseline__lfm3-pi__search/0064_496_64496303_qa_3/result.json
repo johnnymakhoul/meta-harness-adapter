@@ -1,0 +1,23 @@
+{
+  "task": "0064_496_64496303_qa_3",
+  "model": "lfm3-pi",
+  "difficulty": "easy",
+  "question": "What is the seasonal period (m) used in the SARIMA model based on the monthly temperature dataset?",
+  "gold": "12",
+  "answer": "12",
+  "correctness": 1.0,
+  "timed_out": false,
+  "error": null,
+  "agent_seconds": 127.5,
+  "pi_calls": 1,
+  "turns": 5,
+  "tool_calls": 4,
+  "input_tokens": 16043,
+  "output_tokens": 1347,
+  "tools": {
+    "bash": 4
+  },
+  "verifier_log": "[grader] gold='12' pred='12' reward=1.0 method=exact\n",
+  "seconds": 149.8,
+  "killed_calls": 0
+}

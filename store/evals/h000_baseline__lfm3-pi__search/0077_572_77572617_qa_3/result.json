@@ -1,0 +1,24 @@
+{
+  "task": "0077_572_77572617_qa_3",
+  "model": "lfm3-pi",
+  "difficulty": "hard",
+  "question": "What is the p-value from the Goldfeld-Quandt test for homoscedasticity?",
+  "gold": "0.07369564428747265",
+  "answer": "0.30204138751174475",
+  "correctness": 0.0,
+  "timed_out": false,
+  "error": null,
+  "agent_seconds": 319.7,
+  "pi_calls": 1,
+  "turns": 14,
+  "tool_calls": 13,
+  "input_tokens": 81002,
+  "output_tokens": 5733,
+  "tools": {
+    "bash": 11,
+    "write": 2
+  },
+  "verifier_log": "[grader] gold='0.07369564428747265' pred='0.30204138751174475' reward=0.0 method=miss\n",
+  "seconds": 325.7,
+  "killed_calls": 0
+}

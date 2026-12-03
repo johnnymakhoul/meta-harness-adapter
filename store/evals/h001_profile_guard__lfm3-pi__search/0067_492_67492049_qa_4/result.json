@@ -1,0 +1,23 @@
+{
+  "task": "0067_492_67492049_qa_4",
+  "model": "lfm3-pi",
+  "difficulty": "hard",
+  "question": "What is the highest cross-validation accuracy score achieved by any model during K-Fold validation?",
+  "gold": "0.7576",
+  "answer": "0.819672131147541",
+  "correctness": 0.0,
+  "timed_out": false,
+  "error": null,
+  "agent_seconds": 315.8,
+  "pi_calls": 1,
+  "turns": 12,
+  "tool_calls": 11,
+  "input_tokens": 64271,
+  "output_tokens": 4965,
+  "tools": {
+    "bash": 11
+  },
+  "verifier_log": "[grader] gold='0.7576' pred='0.819672131147541' reward=0.0 method=miss\n",
+  "seconds": 318.7,
+  "killed_calls": 0
+}

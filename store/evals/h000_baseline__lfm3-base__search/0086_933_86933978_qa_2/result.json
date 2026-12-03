@@ -1,0 +1,23 @@
+{
+  "task": "0086_933_86933978_qa_2",
+  "model": "lfm3-base",
+  "difficulty": "medium",
+  "question": "What is the difference in the number of instances between the most frequent and second most frequent class labels in the dataset?",
+  "gold": "826",
+  "answer": "825",
+  "correctness": 0.0,
+  "timed_out": false,
+  "error": null,
+  "agent_seconds": 43.2,
+  "pi_calls": 1,
+  "turns": 5,
+  "tool_calls": 4,
+  "input_tokens": 11328,
+  "output_tokens": 710,
+  "tools": {
+    "bash": 4
+  },
+  "killed_calls": 0,
+  "verifier_log": "[grader] gold='826' pred='825' reward=0.0 method=miss\n",
+  "seconds": 46.2
+}

@@ -1,0 +1,23 @@
+{
+  "task": "0032_988_32988907_qa_4",
+  "model": "lfm3-base",
+  "difficulty": "easy",
+  "question": "What is the most common education field among employees in the dataset based on absolute counts?",
+  "gold": "Life Sciences",
+  "answer": "606\n",
+  "correctness": 0.0,
+  "timed_out": false,
+  "error": null,
+  "agent_seconds": 14.0,
+  "pi_calls": 1,
+  "turns": 5,
+  "tool_calls": 4,
+  "input_tokens": 10802,
+  "output_tokens": 397,
+  "tools": {
+    "bash": 4
+  },
+  "killed_calls": 0,
+  "verifier_log": "[grader] gold='Life Sciences' pred='606' reward=0.0 method=miss\n",
+  "seconds": 15.6
+}

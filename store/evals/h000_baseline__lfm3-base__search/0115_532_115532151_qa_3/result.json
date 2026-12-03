@@ -1,0 +1,23 @@
+{
+  "task": "0115_532_115532151_qa_3",
+  "model": "lfm3-base",
+  "difficulty": "hard",
+  "question": "What is the average cross-validation accuracy of the KNN model using 10-fold cross-validation?",
+  "gold": "0.9672",
+  "answer": "0.7848678601875533",
+  "correctness": 0.0,
+  "timed_out": false,
+  "error": null,
+  "agent_seconds": 171.8,
+  "pi_calls": 1,
+  "turns": 11,
+  "tool_calls": 10,
+  "input_tokens": 38594,
+  "output_tokens": 2940,
+  "tools": {
+    "bash": 10
+  },
+  "killed_calls": 0,
+  "verifier_log": "[grader] gold='0.9672' pred='0.7848678601875533' reward=0.0 method=miss\n",
+  "seconds": 174.2
+}

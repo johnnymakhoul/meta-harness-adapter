@@ -1,0 +1,23 @@
+{
+  "task": "0094_146_94146987_qa_5",
+  "model": "lfm3-pi",
+  "difficulty": "medium",
+  "question": "How many data points are displayed in the scatter plot of Damage_per_second_ versus Headshot_DPS__?",
+  "gold": "25",
+  "answer": "25",
+  "correctness": 1.0,
+  "timed_out": false,
+  "error": null,
+  "agent_seconds": 84.1,
+  "pi_calls": 2,
+  "turns": 8,
+  "tool_calls": 6,
+  "input_tokens": 20806,
+  "output_tokens": 1485,
+  "tools": {
+    "bash": 6
+  },
+  "killed_calls": 0,
+  "verifier_log": "[grader] gold='25' pred='25' reward=1.0 method=exact\n",
+  "seconds": 86.2
+}

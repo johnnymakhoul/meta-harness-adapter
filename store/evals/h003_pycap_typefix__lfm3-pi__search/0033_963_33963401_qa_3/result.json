@@ -1,0 +1,23 @@
+{
+  "task": "0033_963_33963401_qa_3",
+  "model": "lfm3-pi",
+  "difficulty": "easy",
+  "question": "How many customers in the first 10 rows of the dataset exited?",
+  "gold": "4",
+  "answer": "4",
+  "correctness": 1.0,
+  "timed_out": false,
+  "error": null,
+  "agent_seconds": 41.8,
+  "pi_calls": 1,
+  "turns": 4,
+  "tool_calls": 3,
+  "input_tokens": 10484,
+  "output_tokens": 753,
+  "tools": {
+    "bash": 3
+  },
+  "killed_calls": 0,
+  "verifier_log": "[grader] gold='4' pred='4' correctness=1.0 method=exact\n",
+  "seconds": 45.3
+}

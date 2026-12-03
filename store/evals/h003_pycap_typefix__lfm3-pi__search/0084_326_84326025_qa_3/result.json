@@ -1,0 +1,23 @@
+{
+  "task": "0084_326_84326025_qa_3",
+  "model": "lfm3-pi",
+  "difficulty": "medium",
+  "question": "What was the largest attacker size recorded in any battle led by Joffrey/Tommen Baratheon?",
+  "gold": "20000",
+  "answer": "20000",
+  "correctness": 1.0,
+  "timed_out": false,
+  "error": null,
+  "agent_seconds": 39.6,
+  "pi_calls": 1,
+  "turns": 4,
+  "tool_calls": 3,
+  "input_tokens": 17356,
+  "output_tokens": 733,
+  "tools": {
+    "bash": 3
+  },
+  "killed_calls": 0,
+  "verifier_log": "[grader] gold='20000' pred='20000' correctness=1.0 method=exact\n",
+  "seconds": 41.5
+}

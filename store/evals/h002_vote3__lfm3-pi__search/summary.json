@@ -1,0 +1,20 @@
+{
+  "harness": "h002_vote3",
+  "model": "lfm3-pi",
+  "set": "search",
+  "n": 30,
+  "errors": 0,
+  "pass_rate": 0.6,
+  "solved": 18,
+  "timeouts": 0,
+  "mean_tool_calls": 10.3,
+  "mean_turns": 12.0,
+  "mean_tokens": 73648.7,
+  "mean_output_tokens": 5232.8,
+  "mean_seconds": 288.5,
+  "by_difficulty": {
+    "easy": "6/6",
+    "medium": "11/15",
+    "hard": "1/9"
+  }
+}

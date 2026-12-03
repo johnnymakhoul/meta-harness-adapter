@@ -1,0 +1,23 @@
+{
+  "task": "0062_379_62379173_qa_3",
+  "model": "lfm3-pi",
+  "difficulty": "medium",
+  "question": "What is the maximum age recorded for an artist in the dataset?",
+  "gold": "130",
+  "answer": "130",
+  "correctness": 1.0,
+  "timed_out": false,
+  "error": null,
+  "agent_seconds": 107.2,
+  "pi_calls": 1,
+  "turns": 6,
+  "tool_calls": 5,
+  "input_tokens": 21195,
+  "output_tokens": 2400,
+  "tools": {
+    "bash": 5
+  },
+  "verifier_log": "[grader] gold='130' pred='130' correctness=1.0 method=exact\n",
+  "seconds": 109.1,
+  "killed_calls": 0
+}

@@ -1,0 +1,23 @@
+{
+  "task": "0041_463_41463553_qa_2",
+  "model": "lfm3-pi",
+  "difficulty": "medium",
+  "question": "Which country has the highest average population in the dataset based on the pie chart analysis?",
+  "gold": "India",
+  "answer": "India",
+  "correctness": 1.0,
+  "timed_out": false,
+  "error": null,
+  "agent_seconds": 109.1,
+  "pi_calls": 1,
+  "turns": 5,
+  "tool_calls": 4,
+  "input_tokens": 13539,
+  "output_tokens": 1226,
+  "tools": {
+    "bash": 4
+  },
+  "verifier_log": "[grader] gold='India' pred='India' reward=1.0 method=exact\n",
+  "seconds": 111.5,
+  "killed_calls": 0
+}

@@ -1,0 +1,23 @@
+{
+  "task": "0089_775_89775918_qa_4",
+  "model": "lfm3-pi",
+  "difficulty": "hard",
+  "question": "How many samples in the cluster corresponding to Class 1 correctly match the original Class 1 label?",
+  "gold": "59",
+  "answer": null,
+  "correctness": 0.0,
+  "timed_out": false,
+  "error": null,
+  "agent_seconds": 575.5,
+  "pi_calls": 1,
+  "turns": 12,
+  "tool_calls": 12,
+  "input_tokens": 210913,
+  "output_tokens": 9151,
+  "tools": {
+    "bash": 12
+  },
+  "verifier_log": "[grader] no answer at /workdir/answer.txt\n",
+  "seconds": 576.4,
+  "killed_calls": 1
+}

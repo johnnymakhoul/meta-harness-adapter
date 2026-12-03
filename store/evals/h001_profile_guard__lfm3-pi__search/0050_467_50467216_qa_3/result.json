@@ -1,0 +1,23 @@
+{
+  "task": "0050_467_50467216_qa_3",
+  "model": "lfm3-pi",
+  "difficulty": "hard",
+  "question": "What is the adjusted Rand index score for the Aggregation dataset when KMeans is applied with k=6 clusters, comparing predicted labels to ground truth?",
+  "gold": "0.794982256654018",
+  "answer": "0.7905812211112854",
+  "correctness": 0.0,
+  "timed_out": false,
+  "error": null,
+  "agent_seconds": 114.8,
+  "pi_calls": 1,
+  "turns": 5,
+  "tool_calls": 4,
+  "input_tokens": 36548,
+  "output_tokens": 1718,
+  "tools": {
+    "bash": 4
+  },
+  "verifier_log": "[grader] gold='0.794982256654018' pred='0.7905812211112854' reward=0.0 method=miss\n",
+  "seconds": 117.6,
+  "killed_calls": 0
+}

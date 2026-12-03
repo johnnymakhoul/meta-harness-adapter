@@ -1,0 +1,20 @@
+{
+  "harness": "h000_baseline",
+  "model": "lfm3-pi",
+  "set": "search",
+  "n": 30,
+  "errors": 0,
+  "pass_rate": 0.733,
+  "solved": 22,
+  "timeouts": 1,
+  "mean_tool_calls": 5.6,
+  "mean_turns": 6.5,
+  "mean_tokens": 32785.1,
+  "mean_output_tokens": 2150.6,
+  "mean_seconds": 132.4,
+  "by_difficulty": {
+    "easy": "6/6",
+    "medium": "14/15",
+    "hard": "2/9"
+  }
+}
